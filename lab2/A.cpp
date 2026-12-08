@@ -5,12 +5,12 @@
 
 using namespace std;
 
-void myfunc(int y){
+void myfunc(int x){
 
     deque<char> q;
     map<char, int> freq;
 
-    for(int i = 0; i < y; ++i){
+    for(int i = 0; i < x; ++i){
         char l;
         cin >> l;
 
@@ -40,11 +40,10 @@ int main(){
     cin >> n;
 
     for(int i = 0; i < n; ++i){
-        int x;
-        cin >> x;
+        int t;
+        cin >> t;
 
-        myfunc(x);
-
+        myfunc(t);
     }
 
 }
